@@ -26,12 +26,12 @@ services:
       ASYNC_INDEXING: 'true'
       PERSISTENCE_LSM_ACCESS_STRATEGY: pread
 #      LOG_LEVEL: debug
-  prometheus:
-    image: bitnami/prometheus:2.54.0
-    restart: always
-    volumes:
-      - ./prometheus/prometheus.yml:/opt/bitnami/prometheus/conf/prometheus.yml
-      - prometheus_data:/prometheus
+#  prometheus:
+#    image: bitnami/prometheus:2.54.0
+#    restart: always
+#    volumes:
+#      - ./prometheus/prometheus.yml:/opt/bitnami/prometheus/conf/prometheus.yml
+#      - prometheus_data:/prometheus
 volumes:
   weaviate_data:
-  prometheus_data:
+#  prometheus_data:
